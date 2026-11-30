@@ -1,0 +1,157 @@
+.carousel .carousel-item {
+  height: 650px;
+  overflow: hidden;
+}
+
+.carousel .carousel-img,
+.carousel .carousel-img img {
+  height: 100%;
+  min-height: 100%;
+}
+
+@media (max-width: 767.98px) {
+  .carousel .carousel-item {
+    height: 420px;
+  }
+}
+
+.facts {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.facts::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(32, 44, 69, 0.82);
+}
+
+.facts .container {
+  position: relative;
+  z-index: 1;
+}
+
+.carousel .owl-nav button {
+  border: 0;
+  cursor: pointer;
+}
+
+.reserva-ok {
+  margin-top: 16px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.reservas-page .reserva-ok {
+  color: #202C45;
+  margin-bottom: 20px;
+}
+
+.reserva-panel {
+  background: #ffffff;
+  border-radius: 5px;
+  padding: 30px 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+}
+
+.reserva-panel h3 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #202C45;
+}
+
+.reserva-form .control-group {
+  margin-bottom: 16px;
+}
+
+.reserva-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #202C45;
+}
+
+.reserva-form .form-control {
+  height: 45px;
+  border-radius: 5px;
+  border: 1px solid #ced4da;
+}
+
+.reserva-form textarea.form-control {
+  height: auto;
+}
+
+.reserva-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-cancel,
+.btn-edit,
+.btn-delete {
+  padding: 8px 16px;
+  border-radius: 40px;
+  border: 0;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-cancel {
+  background: #202C45;
+  color: #ffffff;
+}
+
+.btn-edit {
+  background: #202C45;
+  color: #ffffff;
+  margin-right: 6px;
+  margin-bottom: 6px;
+}
+
+.btn-delete {
+  background: #E81C2E;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.reserva-tabla table {
+  background: #ffffff;
+}
+
+.reserva-tabla thead th {
+  background: #202C45;
+  color: #ffffff;
+  border-color: #202C45;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.reserva-acciones {
+  white-space: nowrap;
+}
+
+.reserva-vacio {
+  margin: 0;
+  color: #666666;
+}
+
+.location-form .reserva-ok {
+  color: #ffffff;
+}
+
+@media (max-width: 767.98px) {
+  .reserva-tabla {
+    font-size: 14px;
+  }
+
+  .carousel .owl-nav .owl-prev,
+  .carousel .owl-nav .owl-next {
+    width: 40px;
+    height: 40px;
+  }
+}
